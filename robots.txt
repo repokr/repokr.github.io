@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://repokr.github.io/doc/sitemap.xml
